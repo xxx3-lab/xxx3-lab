@@ -9,7 +9,7 @@
 <img src="/img/blue_run_8fps.gif" />
 <img src="/img/purple_run_8fps.gif" /> -->
 <p align="center">
-  <video src="/img/6fa417ccf7fbe15199b3c65233e4bce9_720w.mp4" width="800" autoplay loop muted playsinline></video>
+  <video src="img/6fa417ccf7fbe15199b3c65233e4bce9_720w.mp4" width="800" autoplay loop muted playsinline></video>
 <img src="/img/cat.gif"/>
 </p>
 
